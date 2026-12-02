@@ -94,7 +94,7 @@ Often, you have to start writing tests for the duplication to become apparent, a
 - **Review your work as you go to ensure you are adhering to best practices**
 
 ## Workflow
-*This is a good workflow for chunks for agentic work. This workflow is recommended when doing chunks of work autonomously*
+*This workflow is recommended when doing chunks of work autonomously*
 *Don't bother with it for simple tasks or when actively going back and forth with iterative changes with your Human*
 1. Be sure you have a good overview of the work you are about to do *and* the context of how it fits into the larger project (if applicable).
 2. Update task-context with information about the task at hand
